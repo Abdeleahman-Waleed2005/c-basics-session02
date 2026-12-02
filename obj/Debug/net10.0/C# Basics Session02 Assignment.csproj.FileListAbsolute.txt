@@ -1,0 +1,5 @@
+C:\Users\Ahmed Emad\source\repos\C# Basics Session02 Assignment\C# Basics Session02 Assignment\obj\Debug\net10.0\C# Basics Session02 Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ahmed Emad\source\repos\C# Basics Session02 Assignment\C# Basics Session02 Assignment\obj\Debug\net10.0\C# Basics Session02 Assignment.AssemblyInfoInputs.cache
+C:\Users\Ahmed Emad\source\repos\C# Basics Session02 Assignment\C# Basics Session02 Assignment\obj\Debug\net10.0\C# Basics Session02 Assignment.AssemblyInfo.cs
+C:\Users\Ahmed Emad\source\repos\C# Basics Session02 Assignment\C# Basics Session02 Assignment\obj\Debug\net10.0\C# Basics Session02 Assignment.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed Emad\source\repos\C# Basics Session02 Assignment\C# Basics Session02 Assignment\obj\Debug\net10.0\C# Basics Session02 Assignment.sourcelink.json
